@@ -2,14 +2,14 @@
   "rules": {
     "admins": {
       ".read": "auth != null",
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$uid": {
         ".validate": "newData.val() === true || newData.val() === false"
       }
     },
     "movies": {
       ".read": true,
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$movieId": {
         ".validate": "newData.hasChildren(['title', 'image', 'rating', 'year'])",
         "title": {
@@ -40,7 +40,7 @@
     },
     "series": {
       ".read": true,
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$seriesId": {
         ".validate": "newData.hasChildren(['title', 'image', 'rating', 'year', 'episodes'])",
         "title": {
@@ -78,7 +78,7 @@
     },
     "music": {
       ".read": true,
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$musicId": {
         ".validate": "newData.hasChildren(['title', 'image', 'artist'])",
         "title": {
@@ -103,7 +103,7 @@
     },
     "animation": {
       ".read": true,
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$animationId": {
         ".validate": "newData.hasChildren(['title', 'image', 'rating', 'year'])",
         "title": {
@@ -134,7 +134,7 @@
     },
     "carousel": {
       ".read": true,
-      ".write": "auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
+      ".write": "auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com'",
       "$carouselId": {
         ".validate": "newData.hasChildren(['title', 'subtitle', 'image'])",
         "title": {
@@ -158,10 +158,10 @@
       }
     },
     "subscriptions": {
-      ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+      ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
       "$uid": {
-        ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
-        ".write": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
+        ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
+        ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
         ".validate": "$uid === auth.uid",
         "planId": {
           ".validate": "newData.isString() && newData.val().length > 0"
@@ -252,27 +252,27 @@
       }
     },
     "wallet": {
-      ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
-      ".write": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+      ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+      ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
       "balance": {
-        ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
-        ".write": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+        ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+        ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
         ".validate": "newData.isNumber() || newData.hasChildren(['amount', 'updatedBy', 'updatedAt'])"
       },
       "transactions": {
-        ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
-        ".write": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+        ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+        ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
         "$txId": {
           ".validate": "newData.hasChildren(['type', 'amount', 'timestamp'])"
         }
       }
     },
     "users": {
-      ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+      ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
       ".write": "auth != null",
       "$uid": {
-        ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
-        ".write": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
+        ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
+        ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com' || auth.uid === $uid)",
         ".validate": "$uid === auth.uid",
         "email": {
           ".validate": "newData.isString() && newData.val().length > 0"
@@ -298,8 +298,8 @@
       }
     },
     "blockedDevices": {
-      ".read": "auth != null && (auth.token.email === 'mainplatform.nexus@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
-      ".write": true,
+      ".read": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
+      ".write": "auth != null && (auth.token.email === 'arthurdimpoz@gmail.com' || auth.token.email === 'arthurdimpoz@gmail.com')",
       "$deviceId": {
         ".validate": "newData.hasChildren(['blockedAt', 'reason'])",
         "blockedAt": {
