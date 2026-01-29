@@ -6,6 +6,7 @@ import { AuthProvider } from "@/lib/auth-context"
 import { SubscriptionProvider } from "@/lib/subscription-context"
 import { ThemeProvider } from "@/components/theme-provider"
 import SecurityGuard from "@/components/security-guard"
+import { NoRightClick } from "@/components/no-right-click"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
@@ -41,6 +42,7 @@ export default function RootLayout({
         <ThemeProvider defaultTheme="dark" attribute="class" enableSystem>
           <AuthProvider>
             <SubscriptionProvider>
+              <NoRightClick />
               <SecurityGuard />
               {children}
             </SubscriptionProvider>
